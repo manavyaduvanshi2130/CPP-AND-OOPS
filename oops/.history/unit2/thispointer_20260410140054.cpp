@@ -1,0 +1,11 @@
+#include <iostream>
+using namespace std;
+class test{
+    int a;
+    public:
+    void show(int a){
+        this->a=a;
+        cout<<a;
+        
+    }
+}

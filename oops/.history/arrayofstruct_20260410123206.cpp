@@ -1,0 +1,5 @@
+#include<iostream>
+using namespace std;
+struct ABC {
+    int a , b ;
+};

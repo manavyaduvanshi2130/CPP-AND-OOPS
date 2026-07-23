@@ -1,0 +1,11 @@
+#include <iostream>
+using namespace std;
+class grandparent{
+    protected:
+    int a;
+    public:
+    grandparent(){
+        a = 10;
+    }
+};
+class parent

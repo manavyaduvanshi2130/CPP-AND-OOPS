@@ -1,0 +1,9 @@
+#include <iostream>
+using namespace std;
+class Demo{
+    int const x = 10;
+    public:
+    void set_data(int a){
+        x = a;
+    }
+}

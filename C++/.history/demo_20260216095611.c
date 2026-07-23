@@ -1,0 +1,8 @@
+#include<stdio.h>
+int main(){
+   int i , j ;
+   int matrix[3][3]
+   for(i=0;i<3;i++){
+    for
+   }
+}

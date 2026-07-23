@@ -1,0 +1,8 @@
+#include<iostream>
+struct ABC{
+    int a , b ; 
+};
+int main(){
+    struct ABC a1;
+    a1.
+}

@@ -1,0 +1,24 @@
+#include <iostream>
+using namespace std;
+class circle{
+    protected:
+    float pi , r;
+    public:
+    circle(){
+        pi = 3.14;
+        r = 10;
+    }
+};
+class area: public circle{
+    float a;
+    public:
+    void area_of_circle(){
+        a = pi*r*r;
+        cout<<"area"<<a;
+    }
+};
+class perimeter : public circle{
+    float p ;
+    public:
+    void 
+}

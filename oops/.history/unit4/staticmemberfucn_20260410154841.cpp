@@ -1,0 +1,6 @@
+#include <iostream>
+using namespace std;
+class test{
+    static int a;
+    public
+}

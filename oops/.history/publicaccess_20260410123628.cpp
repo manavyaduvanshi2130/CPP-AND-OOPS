@@ -1,0 +1,9 @@
+#include<iostream>
+using namespace std;
+class ABC{
+    public:
+    int a;
+    void getadata(){
+        cout<
+    }
+}

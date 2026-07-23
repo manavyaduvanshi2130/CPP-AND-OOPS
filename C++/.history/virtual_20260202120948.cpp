@@ -1,0 +1,2 @@
+#virtual funcn
+inc

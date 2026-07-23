@@ -1,0 +1,14 @@
+#include <iostream>
+using namespace std;
+class test{
+    int a;
+    public:
+    void input(){
+        cout<<"Enter the value of a : ";
+        cin>>a;
+    }
+    void operator ++(){
+        a++;
+    }
+    
+}

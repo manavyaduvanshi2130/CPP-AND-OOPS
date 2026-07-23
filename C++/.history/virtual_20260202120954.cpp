@@ -1,0 +1,2 @@
+#virtual funcn
+include<ios

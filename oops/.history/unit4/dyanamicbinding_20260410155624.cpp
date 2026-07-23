@@ -1,0 +1,9 @@
+#include <iostream>
+using namespace std;
+class parent{
+    public:
+    virtual void show(){
+        cout<<"in parent class"<<endl;
+    }
+};
+class child : public pare

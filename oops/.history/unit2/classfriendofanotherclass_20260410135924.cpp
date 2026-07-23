@@ -1,0 +1,15 @@
+#include <iostream>
+using namespace std;
+class second;
+class first{
+    int a,b;
+    public:
+    void input(){
+        cin>>a>>b;
+    }
+    friend class second;
+};
+class second{
+    int c;
+    
+}

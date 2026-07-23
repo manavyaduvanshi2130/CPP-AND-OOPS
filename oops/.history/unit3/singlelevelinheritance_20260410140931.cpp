@@ -1,0 +1,15 @@
+#include <iostream>
+using namespace std;
+class parent{
+    protected:
+    int a , b;
+    public:
+    void input(){
+        cout<<"enter two numbers"<<endl;
+        cin>>a>>b;
+    }
+};
+class child: public parent{
+    int c ;
+    
+}

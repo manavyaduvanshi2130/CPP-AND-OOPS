@@ -1,0 +1,19 @@
+#include <iostream>
+using namespace std;
+class parent{
+    public:
+    void show() = 0;
+    void display(){
+        cout<<"funfn in parent class";
+    }
+};
+class child: public parent{
+    public:
+    void show(){
+        cout<<"funfn in child class";
+    }
+    void output(){
+        cout<<"output funfn in child class";
+    }
+};
+void main

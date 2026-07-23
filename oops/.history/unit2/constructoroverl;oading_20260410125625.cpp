@@ -1,0 +1,12 @@
+#include <iostream>
+using namespace std;
+class test {
+    public:
+    test(){
+        cout<<"default constructor";
+    }
+    test(int x){
+        cout<<"parameterized constructor";
+    }
+    test()
+}

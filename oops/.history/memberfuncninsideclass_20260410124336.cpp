@@ -1,0 +1,15 @@
+#include <iostream>
+using namespace std;
+class test{
+    int a , b, c;
+    public:
+    void input(){
+        cout << "Enter two numbers: ";
+        cin >> a >> b;
+    }
+    void sum(){
+        c = a + b;
+        cout << "Sum: " << c;
+    }
+};
+void main()

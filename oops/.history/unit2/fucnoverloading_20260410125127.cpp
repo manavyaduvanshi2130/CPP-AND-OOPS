@@ -1,0 +1,13 @@
+#include <iostream>
+using namespace std;
+class test{
+    public:
+    void show(int x){
+        cout<<"one parameter";
+    }
+    void show(int x , int y){
+        cout<<"two parameter";
+    }
+    void show(int x , i)
+
+};

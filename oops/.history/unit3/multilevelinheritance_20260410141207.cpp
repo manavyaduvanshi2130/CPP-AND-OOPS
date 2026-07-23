@@ -1,0 +1,19 @@
+#include <iostream>
+using namespace std;
+class grandparent{
+    protected:
+    int a ;
+    public:
+    void inputa(){
+        cin>>a;
+    }
+};
+class parent: public grandparent{
+    protected:
+    int b;
+    public:
+    void inputb(){
+        cin>>b;
+    }
+};
+class child : 

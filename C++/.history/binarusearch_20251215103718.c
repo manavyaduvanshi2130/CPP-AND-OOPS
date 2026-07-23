@@ -1,0 +1,7 @@
+#include<stdio.h>
+int main(){
+    int a [50], n, i, key, low, high, mid, found = 0;
+    printf("Enter number of elements: ");
+    scanf("%d", &n);
+    
+}

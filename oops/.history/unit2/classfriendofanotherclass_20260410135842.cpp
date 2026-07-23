@@ -1,0 +1,7 @@
+#include <iostream>
+using namespace std;
+class second;
+class first{
+    int a,b;
+    
+}

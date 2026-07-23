@@ -1,0 +1,12 @@
+#include <iostream>
+using namespace std;
+
+class machine{
+    int a;
+    public:
+    void input(){
+        cout<<"Enter amount:";
+        cin>>a;
+    }
+    void check()
+}

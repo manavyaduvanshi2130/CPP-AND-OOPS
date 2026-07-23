@@ -1,0 +1,12 @@
+#include <iostream>
+using namespace std;
+class circle{
+    protected:
+    float pi , r;
+    public:
+    circle(){
+        pi = 3.14;
+        r = 10;
+    }
+};
+class area
